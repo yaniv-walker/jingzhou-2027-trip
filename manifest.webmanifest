@@ -1,0 +1,16 @@
+{
+  "name": "荆州元旦三日游 · 夫妻互动行程",
+  "short_name": "荆州三日游",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F2F2F7",
+  "theme_color": "#B53324",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
